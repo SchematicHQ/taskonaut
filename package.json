@@ -93,22 +93,22 @@
   },
   "overrides": {
     "eslint": {
-      "minimatch": "11.0.1"
+      "minimatch": "11.0.7"
     },
     "@eslint/config-array": {
-      "minimatch": "11.0.1"
+      "minimatch": "11.0.7"
     },
     "@jest/reporters": {
-      "minimatch": "11.0.1"
+      "minimatch": "11.0.7"
     },
     "jest-config": {
-      "minimatch": "11.0.1"
+      "minimatch": "11.0.7"
     },
     "jest-runtime": {
-      "minimatch": "11.0.1"
+      "minimatch": "11.0.7"
     },
     "test-exclude": {
-      "minimatch": "11.0.1"
+      "minimatch": "11.0.7"
     }
   }
 }
