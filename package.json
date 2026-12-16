@@ -111,7 +111,9 @@
       "glob": "14.0.6"
     },
     "test-exclude": {
-      "minimatch": "11.0.10"
-    }
+      "minimatch": "11.0.10",
+      "glob": "14.0.6"
+    },
+    "cz-conventional-changelog": "$cz-conventional-changelog"
   }
 }
