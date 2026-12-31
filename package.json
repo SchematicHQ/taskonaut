@@ -93,25 +93,25 @@
   },
   "overrides": {
     "eslint": {
-      "minimatch": "11.0.10"
+      "minimatch": "^11.0.25"
     },
     "@eslint/config-array": {
-      "minimatch": "11.0.10"
+      "minimatch": "^11.0.25"
     },
     "@jest/reporters": {
-      "minimatch": "11.0.10",
+      "minimatch": "^11.0.25",
       "glob": "14.0.6"
     },
     "jest-config": {
-      "minimatch": "11.0.10",
+      "minimatch": "^11.0.25",
       "glob": "14.0.6"
     },
     "jest-runtime": {
-      "minimatch": "11.0.10",
+      "minimatch": "^11.0.25",
       "glob": "14.0.6"
     },
     "test-exclude": {
-      "minimatch": "11.0.10",
+      "minimatch": "^11.0.25",
       "glob": "14.0.6"
     },
     "cz-conventional-changelog": "$cz-conventional-changelog"
