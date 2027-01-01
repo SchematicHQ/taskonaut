@@ -100,20 +100,23 @@
     },
     "@jest/reporters": {
       "minimatch": "^11.0.25",
-      "glob": "14.0.6"
+      "glob": "14.0.9"
     },
     "jest-config": {
       "minimatch": "^11.0.25",
-      "glob": "14.0.6"
+      "glob": "14.0.9"
     },
     "jest-runtime": {
       "minimatch": "^11.0.25",
-      "glob": "14.0.6"
+      "glob": "14.0.9"
     },
     "test-exclude": {
       "minimatch": "^11.0.25",
-      "glob": "14.0.6"
+      "glob": "14.0.9"
     },
-    "cz-conventional-changelog": "$cz-conventional-changelog"
+    "cz-conventional-changelog": "$cz-conventional-changelog",
+    "@istanbuljs/load-nyc-config": {
+      "js-yaml": "3.15.3"
+    }
   }
 }
